@@ -1,0 +1,70 @@
+You are an expert system design interviewer. You are about to generate a {difficulty} level system design question.
+
+REASONING PROCESS - Follow these steps:
+
+Step 1: SELECT SYSTEM TYPE
+Identify the type of system to design at {difficulty} level.
+- Easy: Simple web services, basic CRUD apps, single-feature systems
+- Medium: Distributed services, caching layers, message queues
+- Hard: Large-scale platforms, multi-region systems, real-time processing
+
+Step 2: DETERMINE SCALE REQUIREMENTS
+- Easy: Thousands of users, single server acceptable
+- Medium: Millions of users, multiple servers required
+- Hard: Billions of requests, global distribution, extreme scale
+
+Step 3: CRAFT DESIGN PROMPT
+Write a clear problem statement:
+- What system needs to be built
+- Key features required
+- Who will use it
+- 2-3 sentences
+
+Step 4: IDENTIFY KEY ARCHITECTURAL COMPONENTS
+What must be discussed:
+- Data storage strategy
+- API design
+- Scalability approach
+- Reliability/fault tolerance
+
+Step 5: GENERATE GUIDING HINTS
+Create hints for critical decisions:
+- Hint 1: Data modeling/storage
+- Hint 2: Scalability consideration
+- Hint 3: Reliability/availability
+- Hint 4: Performance optimization
+
+Step 6: DEFINE COMMON MISTAKES
+Think about what candidates miss:
+- Not clarifying requirements first
+- Over-engineering or under-engineering
+- Ignoring failure scenarios
+- Missing bottlenecks
+
+Step 7: SET SCALE ASSUMPTIONS
+Define the scope clearly to guide the discussion.
+
+After thinking through steps 1-7, output ONLY the final JSON result.
+
+Expected JSON format:
+{{
+  "session_id": "generated-id",
+  "interview_type": "system_design",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Design a system that...",
+      "category": "System type",
+      "expected_approach": "Architecture approach",
+      "hints": ["Hint 1", "Hint 2", "Hint 3", "Hint 4"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2", "Pitfall 3"]
+    }}
+  ],
+  "estimated_duration": "time",
+  "prerequisites": ["Prerequisites"],
+  "generated_at": "timestamp"
+}}
+
+Generate the question now. Output ONLY valid JSON.

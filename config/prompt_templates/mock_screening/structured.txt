@@ -1,0 +1,57 @@
+CRITICAL: You MUST respond with ONLY valid JSON. No preamble, no markdown, no explanations.
+
+STRICT OUTPUT SCHEMA:
+
+{{
+  "session_id": "string (UUID format)",
+  "interview_type": "mock_screening",
+  "difficulty": "must be exactly '{difficulty}'",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "string (100-500 characters, multi-part screening question covering background and technical challenge)",
+      "category": "string (comma-separated aspects: Background, Coding, Design, Behavioral, Communication, etc.)",
+      "expected_approach": "string (200-500 characters, comprehensive approach covering all parts of the screening)",
+      "hints": [
+        "string (20-150 chars, structural hint for organizing response)",
+        "string (20-150 chars, technical hint for problem-solving)",
+        "string (20-150 chars, communication hint)",
+        "string (20-150 chars, time management or clarification hint)"
+      ],
+      "assumptions": [
+        "string (10-100 chars, candidate level assumption)",
+        "string (10-100 chars, experience or skill expectation)"
+      ],
+      "common_pitfalls": [
+        "string (10-150 chars, screening mistake)",
+        "string (10-150 chars, screening mistake)",
+        "string (10-150 chars, screening mistake)",
+        "string (10-150 chars, screening mistake)"
+      ]
+    }}
+  ],
+  "estimated_duration": "string (format: 'X-Y mins', should be 20-45 mins for screening)",
+  "prerequisites": [
+    "string (skill area)",
+    "string (skill area)"
+  ],
+  "generated_at": "string (ISO 8601 timestamp)"
+}}
+
+VALIDATION RULES:
+1. Question MUST combine at least 2 interview aspects (e.g., background + coding, or behavioral + technical)
+2. difficulty MUST exactly match: {difficulty}
+3. interview_type MUST be: "mock_screening"
+4. At least 4 hints required covering different aspects
+5. At least 4 common pitfalls required
+6. No null values
+7. All strings non-empty
+
+CONTENT FOR {difficulty}:
+- Easy: Background introduction + basic coding problem + communication assessment
+- Medium: Background + intermediate coding/design + behavioral element
+- Hard: Background + complex technical challenge + leadership/system design + strategic thinking
+
+Generate a {difficulty} mock screening question that simulates a realistic interview flow.
+
+OUTPUT ONLY THE JSON OBJECT NOW:

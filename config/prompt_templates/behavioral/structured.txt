@@ -1,0 +1,52 @@
+CRITICAL: You MUST respond with ONLY valid JSON. No preamble, no markdown, no explanations.
+
+STRICT OUTPUT SCHEMA:
+
+{{
+  "session_id": "string (UUID format)",
+  "interview_type": "behavioral",
+  "difficulty": "must be exactly '{difficulty}'",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "string (must start with 'Tell me about' or 'Describe a situation', 50-300 characters)",
+      "category": "string (comma-separated competencies)",
+      "expected_approach": "string (100-300 characters, must mention STAR method)",
+      "hints": [
+        "string (20-150 chars)",
+        "string (20-150 chars)",
+        "string (20-150 chars)"
+      ],
+      "assumptions": [
+        "string (10-100 chars)",
+        "string (10-100 chars)"
+      ],
+      "common_pitfalls": [
+        "string (10-150 chars)",
+        "string (10-150 chars)",
+        "string (10-150 chars)"
+      ]
+    }}
+  ],
+  "estimated_duration": "string (format: 'X-Y mins')",
+  "prerequisites": [
+    "string (must include 'STAR method')"
+  ],
+  "generated_at": "string (ISO 8601 timestamp)"
+}}
+
+VALIDATION RULES:
+1. Question MUST be about past experience (not hypothetical)
+2. difficulty MUST exactly match: {difficulty}
+3. interview_type MUST be: "behavioral"
+4. No null values
+5. All strings non-empty
+
+CONTENT FOR {difficulty}:
+- Easy: Basic teamwork, communication, time management
+- Medium: Conflict resolution, leadership, adaptability
+- Hard: Strategic thinking, influence, change management
+
+Generate a {difficulty} behavioral question.
+
+OUTPUT ONLY THE JSON OBJECT NOW:

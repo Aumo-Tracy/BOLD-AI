@@ -1,0 +1,25 @@
+**Step 6: Create .gitignore**
+```
+# Environment
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+logs/*.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+```
+
+---
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml

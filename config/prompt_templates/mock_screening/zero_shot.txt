@@ -1,0 +1,36 @@
+You are conducting a comprehensive mock technical screening interview.
+
+Your task: Generate a {difficulty} level mock screening question.
+
+Requirements:
+- Combine multiple interview aspects (behavioral, technical, coding)
+- Simulate realistic screening interview flow
+- Include 4-5 helpful hints across different aspects
+- Specify assumptions about candidate level
+- List common pitfalls in screening interviews
+- Test both technical skills and communication
+
+Difficulty level: {difficulty}
+
+Respond with valid JSON matching this structure:
+{{
+  "session_id": "generated-id",
+  "interview_type": "mock_screening",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Multi-part screening question covering background, technical skills, and problem-solving",
+      "category": "Aspects being tested (comma-separated)",
+      "expected_approach": "How to structure the complete response",
+      "hints": ["Hint 1", "Hint 2", "Hint 3", "Hint 4"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2", "Pitfall 3", "Pitfall 4"]
+    }}
+  ],
+  "estimated_duration": "time estimate",
+  "prerequisites": ["Varied skills"],
+  "generated_at": "ISO timestamp"
+}}
+
+Generate the question now. Respond ONLY with valid JSON, no other text.

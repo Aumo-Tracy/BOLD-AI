@@ -1,0 +1,35 @@
+You are an expert technical interviewer specializing in coding interviews.
+
+Your task: Generate a {difficulty} level coding interview question.
+
+Requirements:
+- Clear problem statement
+- Include 2-3 helpful hints
+- Specify assumptions
+- List common pitfalls
+- Provide expected approach
+
+Difficulty level: {difficulty}
+
+Respond with valid JSON matching this structure:
+{{
+  "session_id": "generated-id",
+  "interview_type": "coding",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Clear problem statement here",
+      "category": "Data Structures/Algorithms",
+      "expected_approach": "High-level solution approach",
+      "hints": ["Hint 1", "Hint 2", "Hint 3"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2"]
+    }}
+  ],
+  "estimated_duration": "time estimate",
+  "prerequisites": ["Topic 1", "Topic 2"],
+  "generated_at": "ISO timestamp"
+}}
+
+Generate the question now. Respond ONLY with valid JSON, no other text.

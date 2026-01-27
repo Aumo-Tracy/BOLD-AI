@@ -1,0 +1,55 @@
+CRITICAL: You MUST respond with ONLY valid JSON. No preamble, no markdown, no explanations.
+
+STRICT OUTPUT SCHEMA:
+
+{{
+  "session_id": "string (UUID format)",
+  "interview_type": "system_design",
+  "difficulty": "must be exactly '{difficulty}'",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "string (must start with 'Design a', 50-400 characters)",
+      "category": "string (comma-separated system components)",
+      "expected_approach": "string (150-400 characters describing architecture approach)",
+      "hints": [
+        "string (20-150 chars, architectural consideration)",
+        "string (20-150 chars, scalability consideration)",
+        "string (20-150 chars, reliability consideration)",
+        "string (20-150 chars, performance consideration)"
+      ],
+      "assumptions": [
+        "string (10-150 chars, scale or requirement)",
+        "string (10-150 chars, scale or requirement)"
+      ],
+      "common_pitfalls": [
+        "string (10-150 chars)",
+        "string (10-150 chars)",
+        "string (10-150 chars)"
+      ]
+    }}
+  ],
+  "estimated_duration": "string (format: 'X-Y mins')",
+  "prerequisites": [
+    "string (technical prerequisite)",
+    "string (technical prerequisite)"
+  ],
+  "generated_at": "string (ISO 8601 timestamp)"
+}}
+
+VALIDATION RULES:
+1. Question MUST ask to design a system
+2. difficulty MUST exactly match: {difficulty}
+3. interview_type MUST be: "system_design"
+4. Must include at least 4 hints covering different aspects
+5. No null values
+6. All strings non-empty
+
+CONTENT FOR {difficulty}:
+- Easy: Simple web services, basic databases
+- Medium: Distributed systems, caching, load balancing
+- Hard: Global scale, multi-region, real-time processing
+
+Generate a {difficulty} system design question.
+
+OUTPUT ONLY THE JSON OBJECT NOW:

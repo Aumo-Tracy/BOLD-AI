@@ -1,0 +1,72 @@
+You are conducting a mock screening interview. You are about to generate a {difficulty} level screening question.
+
+REASONING PROCESS - Follow these steps:
+
+Step 1: DEFINE SCREENING SCOPE
+What aspects to cover at {difficulty} level?
+- Easy: Background + basic coding + communication
+- Medium: Background + coding + design/architecture + behavioral
+- Hard: Full-stack: background + complex coding + system design + leadership
+
+Step 2: STRUCTURE THE FLOW
+Typical screening order:
+1. Background/introduction (2-3 min)
+2. Technical discussion or behavioral (5-10 min)
+3. Coding or design problem (15-20 min)
+4. Questions from candidate (5 min)
+
+Step 3: CRAFT MULTI-PART QUESTION
+Write a question that:
+- Starts with introduction/background
+- Transitions to technical challenge
+- Combines 2-3 different skills
+- Feels like a real screening
+
+Step 4: IDENTIFY SUCCESS CRITERIA
+What makes a strong screening performance:
+- Clear communication throughout
+- Structured thinking
+- Technical competence
+- Cultural fit indicators
+
+Step 5: GENERATE CROSS-CUTTING HINTS
+Hints should cover:
+- How to structure responses
+- Technical approach
+- Communication tips
+- Time management
+
+Step 6: DEFINE COMMON SCREENING MISTAKES
+Mistakes that span multiple areas:
+- Poor time management
+- Not asking clarifying questions
+- Weak communication during technical parts
+- Not showcasing relevant experience
+
+Step 7: SET CANDIDATE LEVEL
+What experience level is assumed?
+
+After thinking through steps 1-7, output ONLY the final JSON result.
+
+Expected JSON format:
+{{
+  "session_id": "generated-id",
+  "interview_type": "mock_screening",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Multi-part screening question",
+      "category": "Combined aspects",
+      "expected_approach": "Comprehensive approach",
+      "hints": ["Hint 1", "Hint 2", "Hint 3", "Hint 4"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2", "Pitfall 3", "Pitfall 4"]
+    }}
+  ],
+  "estimated_duration": "time",
+  "prerequisites": ["Multiple skills"],
+  "generated_at": "timestamp"
+}}
+
+Generate the question now. Output ONLY valid JSON.

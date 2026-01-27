@@ -1,0 +1,53 @@
+CRITICAL: You MUST respond with ONLY valid JSON. No preamble, no markdown, no explanations.
+
+STRICT OUTPUT SCHEMA:
+
+{{
+  "session_id": "string (UUID format)",
+  "interview_type": "coding",
+  "difficulty": "must be exactly '{difficulty}'",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "string (50-500 characters)",
+      "category": "string (comma-separated)",
+      "expected_approach": "string (100-300 characters)",
+      "hints": [
+        "string (20-150 chars)",
+        "string (20-150 chars)",
+        "string (20-150 chars)"
+      ],
+      "assumptions": [
+        "string (10-100 chars)",
+        "string (10-100 chars)"
+      ],
+      "common_pitfalls": [
+        "string (10-150 chars)",
+        "string (10-150 chars)",
+        "string (10-150 chars)"
+      ]
+    }}
+  ],
+  "estimated_duration": "string (format: 'X-Y mins')",
+  "prerequisites": [
+    "string (topic)",
+    "string (topic)"
+  ],
+  "generated_at": "string (ISO 8601 timestamp)"
+}}
+
+VALIDATION RULES:
+1. All fields must meet character length requirements
+2. difficulty MUST exactly match: {difficulty}
+3. interview_type MUST be: "coding"
+4. No null values
+5. All strings non-empty
+
+CONTENT FOR {difficulty}:
+- Easy: Basic algorithms, single data structure
+- Medium: Multiple concepts, optimization
+- Hard: Complex algorithms, advanced structures
+
+Generate a {difficulty} coding question.
+
+OUTPUT ONLY THE JSON OBJECT NOW:

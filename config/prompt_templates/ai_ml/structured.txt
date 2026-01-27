@@ -1,0 +1,54 @@
+CRITICAL: You MUST respond with ONLY valid JSON. No preamble, no markdown, no explanations.
+
+STRICT OUTPUT SCHEMA:
+
+{{
+  "session_id": "string (UUID format)",
+  "interview_type": "ai_ml",
+  "difficulty": "must be exactly '{difficulty}'",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "string (50-400 characters, ML-focused question)",
+      "category": "string (comma-separated ML topics)",
+      "expected_approach": "string (150-400 characters, answer approach)",
+      "hints": [
+        "string (20-150 chars, conceptual hint)",
+        "string (20-150 chars, practical hint)",
+        "string (20-150 chars, evaluation/trade-off hint)"
+      ],
+      "assumptions": [
+        "string (10-100 chars, knowledge assumption)",
+        "string (10-100 chars, scope assumption)"
+      ],
+      "common_pitfalls": [
+        "string (10-150 chars, common mistake)",
+        "string (10-150 chars, common mistake)",
+        "string (10-150 chars, common mistake)"
+      ]
+    }}
+  ],
+  "estimated_duration": "string (format: 'X-Y mins')",
+  "prerequisites": [
+    "string (ML prerequisite)",
+    "string (ML prerequisite)"
+  ],
+  "generated_at": "string (ISO 8601 timestamp)"
+}}
+
+VALIDATION RULES:
+1. Question MUST be ML/AI related
+2. difficulty MUST exactly match: {difficulty}
+3. interview_type MUST be: "ai_ml"
+4. At least 3 hints required
+5. No null values
+6. All strings non-empty
+
+CONTENT FOR {difficulty}:
+- Easy: ML fundamentals, basic concepts
+- Medium: Algorithms, model selection, evaluation
+- Hard: Advanced techniques, optimization, research topics
+
+Generate a {difficulty} AI/ML question.
+
+OUTPUT ONLY THE JSON OBJECT NOW:

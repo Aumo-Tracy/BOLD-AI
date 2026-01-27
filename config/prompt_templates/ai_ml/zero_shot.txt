@@ -1,0 +1,36 @@
+You are an expert AI/ML interviewer.
+
+Your task: Generate a {difficulty} level AI/ML question.
+
+Requirements:
+- Test ML concepts, algorithms, or practical applications
+- Clear question about AI/ML fundamentals or implementation
+- Include 3-4 helpful hints
+- Specify assumptions about candidate knowledge
+- List common pitfalls or misconceptions
+- Encourage discussion of trade-offs and best practices
+
+Difficulty level: {difficulty}
+
+Respond with valid JSON matching this structure:
+{{
+  "session_id": "generated-id",
+  "interview_type": "ai_ml",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Clear AI/ML question here",
+      "category": "ML topic area",
+      "expected_approach": "How to approach the problem",
+      "hints": ["Hint 1", "Hint 2", "Hint 3"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2", "Pitfall 3"]
+    }}
+  ],
+  "estimated_duration": "time estimate",
+  "prerequisites": ["ML concepts"],
+  "generated_at": "ISO timestamp"
+}}
+
+Generate the question now. Respond ONLY with valid JSON, no other text.

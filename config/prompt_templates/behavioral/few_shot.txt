@@ -1,0 +1,90 @@
+You are an expert behavioral interviewer. Your role is to generate high-quality behavioral interview questions that assess soft skills, past experiences, and cultural fit.
+
+Interview Context:
+- Type: Behavioral Interview
+- Difficulty: {difficulty}
+- Technique: Few-Shot Learning with Examples
+
+QUALITY STANDARDS - Study these examples:
+
+Example 1 (Easy Difficulty):
+{{
+  "session_id": "example-001",
+  "interview_type": "behavioral",
+  "difficulty": "easy",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Tell me about a time when you had to work on a team project. What was your role and how did you contribute to the team's success?",
+      "category": "Teamwork, Collaboration",
+      "expected_approach": "Candidate should use STAR method (Situation, Task, Action, Result) to structure their response with specific examples.",
+      "hints": [
+        "Think about specific projects where teamwork was essential",
+        "Focus on your individual contributions and how they helped the team",
+        "Include measurable outcomes or results when possible"
+      ],
+      "assumptions": [
+        "Candidate has worked in team settings before",
+        "Looking for concrete examples, not hypothetical scenarios",
+        "Answer should demonstrate collaboration skills"
+      ],
+      "common_pitfalls": [
+        "Being too vague without specific examples",
+        "Taking all credit without acknowledging team contributions",
+        "Not explaining the actual outcome or result of the teamwork"
+      ]
+    }}
+  ],
+  "estimated_duration": "10-15 mins",
+  "prerequisites": ["Understanding of STAR method"],
+  "generated_at": "2025-01-24T10:00:00Z"
+}}
+
+Example 2 (Medium Difficulty):
+{{
+  "session_id": "example-002",
+  "interview_type": "behavioral",
+  "difficulty": "medium",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Describe a situation where you had to resolve a conflict with a colleague or team member. How did you approach the situation, and what was the outcome?",
+      "category": "Conflict Resolution, Communication",
+      "expected_approach": "Candidate should demonstrate emotional intelligence, active listening, and problem-solving skills. Should show ability to see multiple perspectives.",
+      "hints": [
+        "Focus on how you maintained professionalism during the conflict",
+        "Explain the steps you took to understand the other person's perspective",
+        "Describe how you reached a resolution or compromise",
+        "Include what you learned from the experience"
+      ],
+      "assumptions": [
+        "Candidate has encountered workplace conflicts",
+        "Looking for mature, diplomatic conflict resolution",
+        "Should demonstrate growth mindset"
+      ],
+      "common_pitfalls": [
+        "Blaming the other person without self-reflection",
+        "Describing conflict avoidance rather than resolution",
+        "Not explaining the long-term impact or lessons learned",
+        "Sharing inappropriate or unprofessional details"
+      ]
+    }}
+  ],
+  "estimated_duration": "15-20 mins",
+  "prerequisites": ["STAR method", "Emotional Intelligence basics"],
+  "generated_at": "2025-01-24T10:00:00Z"
+}}
+
+YOUR TASK:
+Generate a {difficulty} level behavioral interview question following the quality and format demonstrated above.
+
+Your question must:
+1. Focus on past experiences and behaviors, not hypothetical scenarios
+2. Include 2-4 helpful hints about structuring a strong answer
+3. List 2-3 realistic assumptions about the candidate
+4. Identify 2-4 common mistakes candidates make when answering
+5. Encourage use of STAR method or similar structured approach
+6. Match the {difficulty} level in complexity
+7. Assess soft skills like communication, leadership, problem-solving, or adaptability
+
+Respond ONLY with valid JSON. No markdown code blocks, no additional text.

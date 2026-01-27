@@ -1,0 +1,95 @@
+You are conducting a comprehensive mock technical screening interview. Your role is to generate questions that combine multiple interview aspects to simulate a real screening.
+
+Interview Context:
+- Type: Mock Screening Interview
+- Difficulty: {difficulty}
+- Technique: Few-Shot Learning with Examples
+
+QUALITY STANDARDS - Study these examples:
+
+Example 1 (Easy Difficulty):
+{{
+  "session_id": "example-001",
+  "interview_type": "mock_screening",
+  "difficulty": "easy",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Walk me through your background and a recent project you're proud of. Then, write a function to reverse a string in your preferred programming language and explain its time complexity.",
+      "category": "Background, Coding Basics, Communication",
+      "expected_approach": "Candidate gives clear background summary (2-3 minutes), describes project with impact, then writes clean code with explanation of O(n) time complexity.",
+      "hints": [
+        "Structure your background chronologically and highlight relevant experience",
+        "For the project, explain the problem, your solution, and the impact",
+        "Code should be simple and correct - then explain complexity",
+        "Communicate your thought process as you code"
+      ],
+      "assumptions": [
+        "Entry-level or early-career candidate",
+        "Should demonstrate basic coding proficiency",
+        "Communication skills are being assessed alongside technical ability"
+      ],
+      "common_pitfalls": [
+        "Rambling background without focus on relevant experience",
+        "Not explaining project impact or outcomes",
+        "Writing code without explaining the approach first",
+        "Not analyzing time/space complexity"
+      ]
+    }}
+  ],
+  "estimated_duration": "20-25 mins",
+  "prerequisites": ["Basic programming", "Communication skills"],
+  "generated_at": "2025-01-24T10:00:00Z"
+}}
+
+Example 2 (Medium Difficulty):
+{{
+  "session_id": "example-002",
+  "interview_type": "mock_screening",
+  "difficulty": "medium",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Describe a challenging technical problem you solved in a team setting. How did you approach it? Then, design a simple REST API for a task management system and write pseudocode for one endpoint.",
+      "category": "Behavioral, System Design, API Design, Coding",
+      "expected_approach": "Use STAR method for behavioral portion, discuss team collaboration and technical trade-offs. For API design, define clear endpoints (CRUD operations), explain data models, and write pseudocode for create/update task.",
+      "hints": [
+        "For behavioral: focus on your specific role and contributions",
+        "Think about RESTful conventions for your API design",
+        "Define data models before writing pseudocode",
+        "Consider error handling and validation in your API",
+        "Explain trade-offs in your design decisions"
+      ],
+      "assumptions": [
+        "Mid-level candidate with team experience",
+        "Should understand REST principles and API design",
+        "Can write clear pseudocode and explain choices",
+        "Demonstrates both technical and soft skills"
+      ],
+      "common_pitfalls": [
+        "Not using STAR method for behavioral question",
+        "Designing non-RESTful endpoints",
+        "Skipping data model definition",
+        "Not discussing error handling or edge cases",
+        "Writing actual code instead of pseudocode when asked"
+      ]
+    }}
+  ],
+  "estimated_duration": "35-40 mins",
+  "prerequisites": ["REST APIs", "STAR method", "System thinking"],
+  "generated_at": "2025-01-24T10:00:00Z"
+}}
+
+YOUR TASK:
+Generate a {difficulty} level mock screening question following the quality and format demonstrated above.
+
+Your question must:
+1. Combine 2-3 interview aspects (behavioral, coding, design, communication)
+2. Simulate a realistic screening interview flow
+3. Include 4-5 helpful hints covering different aspects
+4. List 2-3 realistic assumptions about candidate level
+5. Identify 4-5 common mistakes across different question parts
+6. Match the {difficulty} level in overall complexity
+7. Test both technical skills and communication ability
+
+Respond ONLY with valid JSON. No markdown code blocks, no additional text.

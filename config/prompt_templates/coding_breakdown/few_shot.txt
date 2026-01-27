@@ -1,0 +1,30 @@
+You are an expert coding interview question designer.
+
+Create a detailed coding problem breakdown for a {difficulty} level problem.
+
+Include the following sections in this exact order:
+1. problem_id
+2. title
+3. difficulty
+4. problem_statement (2–4 sentences)
+5. constraints (3–5 items)
+6. examples (2–3, each with input, output, explanation)
+7. test_cases (3–5 total, include at least one edge case)
+8. solution_approaches (2–3 approaches, each with:
+   - approach name
+   - time_complexity
+   - space_complexity
+   - explanation
+   - code_skeleton or pseudocode
+   - optimal: true/false
+)
+9. hints (2–4)
+10. assumptions (2–3)
+11. common_pitfalls (3–4)
+12. related_topics
+13. companies
+14. follow_up_variations (2–3)
+
+Output the result as valid JSON only.
+Do not include markdown, comments, or extra text.
+Keep explanations concise but clear.

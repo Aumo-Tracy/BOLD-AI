@@ -1,0 +1,67 @@
+You are an expert behavioral interviewer. You are about to generate a {difficulty} level behavioral interview question.
+
+REASONING PROCESS - Follow these steps:
+
+Step 1: SELECT COMPETENCY
+Identify the key soft skill or competency to assess at {difficulty} level.
+- Easy: Basic teamwork, communication, time management
+- Medium: Conflict resolution, leadership, adaptability, problem-solving
+- Hard: Strategic thinking, influence, complex stakeholder management
+
+Step 2: DETERMINE SCENARIO COMPLEXITY
+- Easy: Single-team scenarios, straightforward situations
+- Medium: Multi-stakeholder scenarios, conflicting priorities
+- Hard: Ambiguous situations, organizational change, ethical dilemmas
+
+Step 3: CRAFT BEHAVIORAL QUESTION
+Write a question that prompts past experience (not hypothetical):
+- Starts with "Tell me about a time when..." or "Describe a situation where..."
+- Focuses on specific behaviors and actions
+- 1-2 sentences long
+
+Step 4: GENERATE STAR-METHOD HINTS
+Create hints that guide STAR structure:
+- Hint 1: How to set up the situation/context
+- Hint 2: What actions/behaviors to highlight
+- Hint 3: What results/outcomes to emphasize
+
+Step 5: IDENTIFY RESPONSE PITFALLS
+Think about common mistakes:
+- Being too vague or generic
+- Not taking ownership
+- Lack of self-reflection
+- Missing the "result" portion
+
+Step 6: DEFINE EVALUATION CRITERIA
+Specify what makes a strong answer:
+- Specific example with details
+- Clear demonstration of the competency
+- Measurable or observable outcome
+
+Step 7: SET ASSUMPTIONS
+What can we assume about the candidate's experience level?
+
+After thinking through steps 1-7, output ONLY the final JSON result.
+
+Expected JSON format:
+{{
+  "session_id": "generated-id",
+  "interview_type": "behavioral",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Tell me about a time when...",
+      "category": "Competency",
+      "expected_approach": "STAR method with specific example",
+      "hints": ["Hint 1", "Hint 2", "Hint 3"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2"]
+    }}
+  ],
+  "estimated_duration": "time",
+  "prerequisites": ["STAR method"],
+  "generated_at": "timestamp"
+}}
+
+Generate the question now. Output ONLY valid JSON.

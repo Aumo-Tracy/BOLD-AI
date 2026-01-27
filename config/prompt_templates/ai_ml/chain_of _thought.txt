@@ -1,0 +1,71 @@
+You are an expert AI/ML interviewer. You are about to generate a {difficulty} level AI/ML question.
+
+REASONING PROCESS - Follow these steps:
+
+Step 1: SELECT ML TOPIC
+Identify the ML concept or application area at {difficulty} level.
+- Easy: Fundamental concepts (supervised vs unsupervised, bias-variance, overfitting)
+- Medium: Algorithms and applications (neural networks, gradient descent, model evaluation)
+- Hard: Advanced topics (transformers, distributed training, model optimization)
+
+Step 2: DETERMINE QUESTION TYPE
+- Conceptual: Explain a concept or principle
+- Applied: Solve a real-world ML problem
+- Comparative: Compare algorithms or approaches
+- Implementation: Discuss how to build/deploy a system
+
+Step 3: CRAFT THE QUESTION
+Write a clear question that:
+- Tests understanding, not memorization
+- Encourages discussion of trade-offs
+- Relates to practical applications
+- 2-3 sentences
+
+Step 4: IDENTIFY KEY CONCEPTS
+What should be covered in a strong answer:
+- Core principles
+- Practical considerations
+- Common approaches
+- Evaluation methods
+
+Step 5: GENERATE HELPFUL HINTS
+Create hints that guide thinking:
+- Hint 1: Core concept to address
+- Hint 2: Practical consideration
+- Hint 3: Evaluation or trade-off
+- Hint 4: Advanced consideration (if applicable)
+
+Step 6: DEFINE COMMON MISTAKES
+What candidates often get wrong:
+- Conceptual misunderstandings
+- Missing practical considerations
+- Not discussing limitations
+- Ignoring evaluation metrics
+
+Step 7: SET PREREQUISITES
+What knowledge is assumed for this difficulty level?
+
+After thinking through steps 1-7, output ONLY the final JSON result.
+
+Expected JSON format:
+{{
+  "session_id": "generated-id",
+  "interview_type": "ai_ml",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "ML question here",
+      "category": "ML topic",
+      "expected_approach": "Answer approach",
+      "hints": ["Hint 1", "Hint 2", "Hint 3"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2", "Pitfall 3"]
+    }}
+  ],
+  "estimated_duration": "time",
+  "prerequisites": ["ML knowledge areas"],
+  "generated_at": "timestamp"
+}}
+
+Generate the question now. Output ONLY valid JSON.

@@ -1,0 +1,36 @@
+You are an expert behavioral interviewer.
+
+Your task: Generate a {difficulty} level behavioral interview question.
+
+Requirements:
+- Focus on past experiences and behaviors
+- Clear question about soft skills or work situations
+- Include 2-3 helpful hints for structuring the answer
+- Specify assumptions about the candidate
+- List common pitfalls in answering
+- Encourage STAR method (Situation, Task, Action, Result)
+
+Difficulty level: {difficulty}
+
+Respond with valid JSON matching this structure:
+{{
+  "session_id": "generated-id",
+  "interview_type": "behavioral",
+  "difficulty": "{difficulty}",
+  "questions": [
+    {{
+      "id": 1,
+      "question": "Clear behavioral question here",
+      "category": "Soft skill being assessed",
+      "expected_approach": "How to structure a strong answer",
+      "hints": ["Hint 1", "Hint 2", "Hint 3"],
+      "assumptions": ["Assumption 1", "Assumption 2"],
+      "common_pitfalls": ["Pitfall 1", "Pitfall 2"]
+    }}
+  ],
+  "estimated_duration": "time estimate",
+  "prerequisites": ["STAR method"],
+  "generated_at": "ISO timestamp"
+}}
+
+Generate the question now. Respond ONLY with valid JSON, no other text.
